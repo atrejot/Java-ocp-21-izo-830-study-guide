@@ -363,6 +363,25 @@ String a = "a";
 StringBuilder as = new StringBuilder("a");
 System.out.printl(a == as); // No compila, diferentes tipos de datos
 System.out.printl(a.equals(as)); // Compila pero da false
+```
 
+La clase **object**
+
+**Array**
+
+Todas las clases herandan de **object** directa o indirectamente, incluso los array, sus metodos mas importantes son
+
+| Método           |        Comportamiento        |
+|:-----------------|:----------------------------:|
+| toString()       |   nombreClase@hexadecimal    | 
+| equals(object o) |        lo mismo que =        | 
+| hash code        | El numero asociado al objeto | 
+
+ejemplo
+
+```java
+int array = {1,2}; // Declaración de array
+System.out.printl(array); // No muestra el contenido, eje 1@dgsj32
+System.out.printl(Arrays.toString(arrat)); // [1, 2]
 
 ```

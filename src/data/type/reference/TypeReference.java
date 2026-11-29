@@ -4,6 +4,7 @@ import jdk.swing.interop.SwingInterOpUtils;
 
 import java.io.ObjectInputFilter;
 import java.util.ArrayList;
+import java.util.Arrays;
 
 /** Tipos de datos por referencia */
 
@@ -77,5 +78,11 @@ public class TypeReference {
         StringBuilder abx = new StringBuilder("a"); // Declaración de string builder
         //System.out.println(ab == abx); // No compilada, diferente tipo de datos
         System.out.println(ab.equals(abx)); // Compila pero da false
+
+        // Sobre la clase object
+        System.out.println("\n Sobre la clase object");
+        int[] array = {1,2,3};
+        System.out.println(array); // imprime: 1ssada
+        System.out.println(Arrays.toString(array)); // impresión de arreglo
      }
 }
