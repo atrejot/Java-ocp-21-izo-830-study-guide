@@ -356,3 +356,13 @@ Perro p1 = new Perro("a"); // Declaración de valor 1
 Perro p2 = new Perro("a"); //Declaración de valor 2
 p1.equeals(p2); // false: comparación de dirección de mamoria
 ```
+
+**== entre tipos de datos incompatibles**
+```java
+String a = "a";
+StringBuilder as = new StringBuilder("a");
+System.out.printl(a == as); // No compila, diferentes tipos de datos
+System.out.printl(a.equals(as)); // Compila pero da false
+
+
+```

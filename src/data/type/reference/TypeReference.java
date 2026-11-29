@@ -1,5 +1,7 @@
 package data.type.reference;
 
+import jdk.swing.interop.SwingInterOpUtils;
+
 import java.io.ObjectInputFilter;
 import java.util.ArrayList;
 
@@ -62,5 +64,18 @@ public class TypeReference {
         System.out.println(aEquals == bEquals); // false: realiza la compración de dirección de memoria
         System.out.println(aEquals.equals(bEquals));// true: realiza la comparación del valor
 
+        // Si una clase no sobrescribe el equeal(), hereda del object y seria lo mismo que ==
+        // Class Perro{String: "Perro"}; // Declaración de class perro
+        // Perro perro1 = new Perro("perro"); Declaración de objeto 1
+        // Perro perro2 = new Perro("perro"); // Declaración de objeto 2
+        // perro1.equeals(perro2); // false; comparación de dirección de memoria
+
+
+        // == Contra tipos de datos distintos
+        System.out.println("\n == Contra tipos de datos distintos");
+        String ab = "a"; // Declaración de primer valor
+        StringBuilder abx = new StringBuilder("a"); // Declaración de string builder
+        //System.out.println(ab == abx); // No compilada, diferente tipo de datos
+        System.out.println(ab.equals(abx)); // Compila pero da false
      }
 }
