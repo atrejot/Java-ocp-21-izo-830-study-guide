@@ -383,5 +383,27 @@ ejemplo
 int array = {1,2}; // Declaración de array
 System.out.printl(array); // No muestra el contenido, eje 1@dgsj32
 System.out.printl(Arrays.toString(arrat)); // [1, 2]
-
 ```
+
+**String a fondo**
+
+Caracteristicas clave:
+- **Es una clase** no un primitivo.
+- Es **final** no se puede heredar de ella.
+- Es **inmutable** una vez creada no se puede modificar, lo metodos que lo modifican solo devuelven un string nuevo
+
+``` java
+String a = "java";
+a.toUpperCase(); // Lo hace mayusculas pero nadie lo guarda
+System.out.printl(a); // devuelve java
+
+a = a.toUpperCase(); // Asiganción en esa variable
+System.out.printl(a); // Devuelve el valor de JAVA
+
+String t = "a"; // asignación de valor t
+t.concat("b"); // concatenación de valor b
+t += "c"; // guardado de nuevo valor
+System.out.printl(t); // Imprime ac
+```
+
+Por que es inmutable? por seguridad, las contraseñas, rutas, url no pueden cambiar a escondidas

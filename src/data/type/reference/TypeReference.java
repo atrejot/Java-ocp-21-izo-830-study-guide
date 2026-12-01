@@ -5,6 +5,7 @@ import jdk.swing.interop.SwingInterOpUtils;
 import java.io.ObjectInputFilter;
 import java.util.ArrayList;
 import java.util.Arrays;
+import java.util.Locale;
 
 /** Tipos de datos por referencia */
 
@@ -84,5 +85,23 @@ public class TypeReference {
         int[] array = {1,2,3};
         System.out.println(array); // imprime: 1ssada
         System.out.println(Arrays.toString(array)); // impresión de arreglo
-     }
+
+        // String a fondo
+        System.out.println("\n String a fondo");
+        // No se asigna el valor nuevo a la variable
+        String axb = "java"; // Declaración de valor
+        axb.toUpperCase(); // Se hacen mayusculas las palabras pero no se guardan en memoria
+        System.out.println(axb); // imprime java
+
+        axb = axb.toUpperCase(); // Se guarda el valor en memoria
+        System.out.println(axb); // Imprime "JAVA"
+
+        // Concatenación
+        axb.concat(" programa"); // concatenación de valor, pero no se guarda en memoria
+        System.out.println(axb);
+
+        axb += " programa"; // Se guarda la variable con el resultado
+        System.out.println(axb); // Imprime "JAVA programa"
+
+    }
 }
