@@ -103,5 +103,15 @@ public class TypeReference {
         axb += " programa"; // Se guarda la variable con el resultado
         System.out.println(axb); // Imprime "JAVA programa"
 
+        // String pool
+        System.out.println("\n String pool");
+        String axpool = "a"; // Declaración de primer valor
+        String abpool = "a"; // Reutiliza le mismo objeto del pool
+        String stpool = new String("a"); // New crea un objeto fuera del pool
+
+        System.out.println(axpool == abpool); // true
+        System.out.println(axpool == stpool); // false
+        System.out.println(axpool.equals(stpool)); // true
+
     }
 }

@@ -407,3 +407,21 @@ System.out.printl(t); // Imprime ac
 ```
 
 Por que es inmutable? por seguridad, las contraseñas, rutas, url no pueden cambiar a escondidas
+
+
+**String pool**
+
+Es una zona especial de memoria donde java reutiliza los elementos que ya tiene
+
+``` java
+String a = "a"; // Declaración de primer valor a comparar
+String b = "a"; // Reutiliza el mismo objeto del pool
+String c = new String("a"); // New siempre crea un objeto nuevo fuera del pool
+
+System.out.printl(a == b); // true 
+System.out.printl(a == c); // false 
+System.out.printl(a.equals(c)); // true 
+
+```
+
+
