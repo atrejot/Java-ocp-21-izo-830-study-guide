@@ -3,6 +3,7 @@ package data.type.reference;
 import jdk.swing.interop.SwingInterOpUtils;
 
 import java.io.ObjectInputFilter;
+import java.sql.SQLOutput;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Locale;
@@ -112,6 +113,17 @@ public class TypeReference {
         System.out.println(axpool == abpool); // true
         System.out.println(axpool == stpool); // false
         System.out.println(axpool.equals(stpool)); // true
+
+        // Concatenación String +
+        // Se evaluan de izquierda a derecha
+        // Se concatena aquello que tenga una String
+        // todo null se concatema a ""
+        System.out.println("\n Concatenación con +");
+        System.out.println(1 + 1 + "a"); // "2a"
+        System.out.println("a" + 1 + 1); // "a11"
+        String validateNull = null;
+        validateNull += "a";
+        System.out.println(validateNull); // "nulla"
 
     }
 }

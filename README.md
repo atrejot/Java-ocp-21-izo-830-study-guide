@@ -421,7 +421,27 @@ String c = new String("a"); // New siempre crea un objeto nuevo fuera del pool
 System.out.printl(a == b); // true 
 System.out.printl(a == c); // false 
 System.out.printl(a.equals(c)); // true 
-
 ```
+
+Concatenación con +
+
+A considerar
+
+- Se puede concatenar siempre y cuando alguno de los operadores sea String
+- si un valor es null  se parasa como cadena "null"
+- Se evalua de izquierda a derecha
+
+Ejemplo
+
+
+```java
+System.out.printl(1 + 2 + "a"); // "3a"
+System.out.printl("a" + 1+ 2); // "a12"
+Syste.out.printl("a" + null); //"anull"
+String s = null;
+s += "a"; // "nulla"
+```
+
+
 
 
