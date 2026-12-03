@@ -442,6 +442,12 @@ String s = null;
 s += "a"; // "nulla"
 ```
 
+**Métodos String**
+
+Las posiciones indices, comienzan en 0, en metodos con inciio y fin el inicio se incluye y el fin no
+
+"animals*
+ 1234567
 
 
 
