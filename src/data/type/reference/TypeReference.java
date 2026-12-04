@@ -125,5 +125,11 @@ public class TypeReference {
         validateNull += "a";
         System.out.println(validateNull); // "nulla"
 
+        // Encadadenar métodos
+        System.out.println("\n Encadenar medotos");
+        String encadenarS = " java ".trim().toLowerCase().replace('a', 'A');
+        System.out.println(encadenarS);
+
+
     }
 }

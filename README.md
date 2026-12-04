@@ -449,5 +449,11 @@ Las posiciones indices, comienzan en 0, en metodos con inciio y fin el inicio se
 "animals*
  1234567
 
+**Encadenar métodos**
 
+Cada método retorna un string nuevo y el siguiente trabaja sobre ese
 
+```java
+String r = " java ".trim().toLowerCase().replace('a', 'A');
+System.out.printl(r); // "JAVA"
+```
