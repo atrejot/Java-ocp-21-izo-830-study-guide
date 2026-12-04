@@ -457,3 +457,26 @@ Cada método retorna un string nuevo y el siguiente trabaja sobre ese
 String r = " java ".trim().toLowerCase().replace('a', 'A');
 System.out.printl(r); // "JAVA"
 ```
+
+**Text blocks**
+
+Sirve para escribir string en varias lineas
+
+- Despues de """ de apertura debe de tener un salto de linea
+- Los espacios al final de cada linea se eliminan
+- Las comillas "" se pueden escribir sin escaparlas
+
+``` java
+String json = """
+{
+    "nombre": "ana"
+}
+""";
+
+```
+
+
+
+
+
+

@@ -130,6 +130,14 @@ public class TypeReference {
         String encadenarS = " java ".trim().toLowerCase().replace('a', 'A');
         System.out.println(encadenarS);
 
+        // Text block
+        System.out.println("\n Text blocks");
+        String json = """
+                {
+                    "nombre": "ana"
+                }
+                """;
+        System.out.println(json); // Impresión de text block
 
     }
 }
