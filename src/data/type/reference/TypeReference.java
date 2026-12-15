@@ -143,6 +143,7 @@ public class TypeReference {
         System.out.println("Declaración de String Builder");
         StringBuilder sb1 = new StringBuilder("coco");
         StringBuilder sb2 = new StringBuilder(50);
+        //StringBuilder sb3 = "123"; // Erorr de compilacion
 
         System.out.println(sb1); // Impresión de String builder
         System.out.println(sb2); // Impresión de String builder
