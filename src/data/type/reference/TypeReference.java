@@ -139,7 +139,12 @@ public class TypeReference {
                 """;
         System.out.println(json); // Impresión de text block
 
-        System.out.println("Notas 1");
+        System.out.println("\n Inicio de String Builder");
+        System.out.println("Declaración de String Builder");
+        StringBuilder sb1 = new StringBuilder("coco");
+        StringBuilder sb2 = new StringBuilder(50);
 
+        System.out.println(sb1); // Impresión de String builder
+        System.out.println(sb2); // Impresión de String builder
     }
 }
