@@ -474,11 +474,20 @@ String json = """
 """;
 
 ```
-Nota 22
+
+**String builder**
+
+La diferencia de String y String builder es que String builder es mutable es decir ese mismo objeto es el que se modifica
+
+Forma de declarar un **String builder**
 
 
-
-
+```java
+StringBuilder sb1 = new StringBuilder(); // sb vacio
+StringBuilder sb2 = new StringBuilder("123"); // sb comienza como texto
+StringBuilder sb3 = new StringBuilder(50); // Capacidad maxima 50 caracteres
+StringBuilder sb4 = "123"; // No compila no hay literales de StringBuilder
+```
 
 
 
