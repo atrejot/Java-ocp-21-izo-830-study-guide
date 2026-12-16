@@ -509,3 +509,16 @@ las colecciones solo guardan Object, tambien un wrapper representa el valor de n
 - Todos los wrapper son inmutables
 - No se puede heredar de ellos
 - Los 6 numericos heredam de Number, character y Boolean no
+
+**Desde java 5, java convierte entre primitivo y wrapper**
+
+Autoboxin y unboxing
+
+```java
+Integer a = 5; // autoboxing equivale a Integer.ValueOf(5)
+int b = a; // unboxing equivale a a.intValue()
+Integer c = a + 10; // unboxing, suma y autoboxing
+
+
+
+```

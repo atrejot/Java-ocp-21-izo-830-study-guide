@@ -147,5 +147,17 @@ public class TypeReference {
 
         System.out.println(sb1); // Impresión de String builder
         System.out.println(sb2); // Impresión de String builder
+
+
+        System.out.println("\n Wrapper, autoboxing y unboxing");
+        Integer ia1 = 5; // autoboxing
+        int ia2 = ia1; // unboxing
+        Integer iaa2 = ia1 + 10;
+
+        System.out.println("Valor: " + iaa2);
+
+
+
+
     }
 }
