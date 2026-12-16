@@ -518,7 +518,23 @@ Autoboxin y unboxing
 Integer a = 5; // autoboxing equivale a Integer.ValueOf(5)
 int b = a; // unboxing equivale a a.intValue()
 Integer c = a + 10; // unboxing, suma y autoboxing
-
-
-
 ```
+
+**Condiciones en java**
+
+Glosario
+
+**Condicion**
+Una pregunta que responde si es verdadero o falso
+
+**Expresion booleana** 
+Cualquier pregunta que responde una booleano, una condición es una expresión booleana
+
+**Expresión**
+Codigo que reproduce un valor
+
+
+
+
+
+
