@@ -489,5 +489,23 @@ StringBuilder sb3 = new StringBuilder(50); // Capacidad maxima 50 caracteres
 StringBuilder sb4 = "123"; // No compila no hay literales de StringBuilder
 ```
 
+**Class Wrapper (envoltorios)**
+
+Hay muchas situaciones donde se necesita un wrapper que un primitivo, por ejemplo
+las colecciones solo guardan Object, tambien un wrapper representa el valor de null como vacio
+
+| Primitivo |  wrapper  |   observacion   |
+|:----------|:---------:|:---------------:|
+| byte      |   Byte    |                 |
+| short     |   Short   |                 |
+| int       |  Integer  | No se llama int |
+| long      |   Long    |                 |
+| float     |   Float   |                 |
+| double    |  Double   |                 |
+| char      | Character |                 |
+| boolean   |  Boolean  |                 |
 
 
+- Todos los wrapper son inmutables
+- No se puede heredar de ellos
+- Los 6 numericos heredam de Number, character y Boolean no
