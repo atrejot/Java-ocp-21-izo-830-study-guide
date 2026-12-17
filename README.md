@@ -538,5 +538,7 @@ Codigo que reproduce un valor
 
 -- Reglas
 
+-- Operadores logicos
+
 
 
