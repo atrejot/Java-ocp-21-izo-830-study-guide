@@ -533,6 +533,8 @@ Cualquier pregunta que responde una booleano, una condición es una expresión b
 **Expresión**
 Codigo que reproduce un valor
 
+-- Operadores que se usan en las expresiones
+
 
 
 
