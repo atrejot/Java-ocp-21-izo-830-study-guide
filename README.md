@@ -543,6 +543,6 @@ Codigo que reproduce un valor
 -- descripcion
 
 -- Tablas de verdad
-
+-- descripcion
 
 
