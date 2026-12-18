@@ -540,6 +540,7 @@ Codigo que reproduce un valor
 -- descripcion
 
 -- Operadores logicos
+-- descripcion
 
 -- Tablas de verdad
 
