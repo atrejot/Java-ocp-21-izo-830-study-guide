@@ -534,7 +534,7 @@ Cualquier pregunta que responde una booleano, una condición es una expresión b
 Codigo que reproduce un valor
 
 -- Operadores que se usan en las expresiones
-
+-- descripcion
 
 -- Reglas
 
