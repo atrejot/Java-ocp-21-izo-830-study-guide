@@ -546,5 +546,6 @@ Codigo que reproduce un valor
 -- descripcion
 
 -- contaiundo
+-- descripcion
 
 
