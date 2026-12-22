@@ -1,4 +1,4 @@
-package condition;
+package condition.condition;
 
 public class Condition
 {
