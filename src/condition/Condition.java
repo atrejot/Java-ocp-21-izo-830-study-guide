@@ -32,5 +32,27 @@ public class Condition
         boolean r = (a > 3) || (++a > 0);
         System.out.println("Valor de r: " + a);
 
+        // Operadores por mayor precendencia del mayor al menor
+        /**
+         * 1.- ! ++ -- (operadores unitarios)
+         * 2.- * / %
+         * 3.- + -
+         * 4.- < > <= >
+         * 5.- &
+         * 6.-
+         * 7.- |
+         * 9.- &&
+         * 10.- ||
+         * 11-. ?:
+         * 12.- = += -= (asignación)
+         */
+
+        // Valore de precedencia de operadores
+        System.out.println("\nValor de precedencia de operadores: " + (true || false && false)); // true
+        System.out.println("Valor de precedencia de operadores: " + (!true == false)); // true
+
+
+
+
     }
 }
