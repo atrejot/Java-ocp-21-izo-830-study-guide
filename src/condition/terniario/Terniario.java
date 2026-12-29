@@ -18,6 +18,8 @@ public class Terniario {
         System.out.println("El resultado es " + (a > 20 ? true : false));
 
         // Siempre se evalua solo una de las ramas
-
+        //int x = true ? 1 : "uno";        // "uno" no es int
+        Object o = true ? 1 : "uno";     // los dos son Object
+        var v = true ? 1 : "uno";        // v tiene un tipo común (Object y
     }
 }
