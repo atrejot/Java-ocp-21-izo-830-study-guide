@@ -21,5 +21,7 @@ public class Terniario {
         //int x = true ? 1 : "uno";        // "uno" no es int
         Object o = true ? 1 : "uno";     // los dos son Object
         var v = true ? 1 : "uno";        // v tiene un tipo común (Object y
+        var v = true ? 1 : "uno";        // v tiene un tipo común (Object y
+        
     }
 }
